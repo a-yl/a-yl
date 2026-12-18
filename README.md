@@ -2,7 +2,7 @@
 
 I'm Anthony, an engineer who helps software and the teams that build it run faster and smoother.
 
-I'm building [Celaire](https://celaire.app), a community for slow, artisanal fashion. Collect inspiration from anywhere on the web, see how others style the things you love, and trade with fellow enthusiasts. Before that, I spent four years on at Amazon on Kindle, re-architecting core reading features.
+I'm building [Celaire](https://celaire.app), a community for slow, artisanal fashion. Collect inspiration from anywhere on the web, see how others style the things you love, and trade with fellow enthusiasts. Before that, I spent four years at Amazon on Kindle, re-architecting core reading features.
 
 I'm a big believer in the Unix philosophy: compact, modular tools that do one thing well. I develop a lot of my own tools to optimize my workflow, and I tinker with electronics and 3D printing to do the same for my day-to-day life.
 
